@@ -1,0 +1,5 @@
+joblib.__version__,sklearn.__version__,numpy.__version__,pandas.__version__
+('1.6.0', '1.9.1', '2.5.3', '3.0.6')
+
+
+python
