@@ -1,0 +1,10 @@
+import streamlit as st
+st.title('My first app')
+st.header('hello')
+st.text('its exciting')
+st.write('streamlit is a UI application')
+st.text_input('Enter the name:')
+st.number_input('Enter the age:')
+st.button('Click')
+st.slider('value',0,100)
+st.selectbox('choose',['India','USA','uk'])
